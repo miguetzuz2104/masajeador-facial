@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "masajeador-facial",
+  "compatibility_date": "2026-05-29",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "landig-masajeador-facial"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
